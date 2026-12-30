@@ -1,13 +1,18 @@
 /* العالمية للأغذية — service worker خاص بلوحة التحكم (scope: /admin/) */
-const VERSION = 'alamia-admin-v1';
+const VERSION = 'alamia-admin-v3';
 const SHELL = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './app.js',
-  './config.js',
-  './icon-192.png',
-  './icon-512.png'
+  '../app.js',
+  '../config.js',
+  '../icon-admin-192.png',
+  '../icon-admin-512.png',
+  '../bg-header.webp',
+  '../bg-legumes.webp',
+  '../bg-grains.webp',
+  '../bg-herbs.webp',
+  '../bg-meals.webp'
 ];
 
 self.addEventListener('install', e => {
