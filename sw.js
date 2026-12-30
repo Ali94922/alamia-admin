@@ -1,5 +1,5 @@
 /* العالمية للأغذية — service worker خاص بلوحة التحكم (scope: /admin/) */
-const VERSION = 'alamia-admin-v3';
+const VERSION = 'alamia-admin-v4';
 const SHELL = [
   './',
   './index.html',
